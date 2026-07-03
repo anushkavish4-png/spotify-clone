@@ -5,7 +5,7 @@ A front-end clone of Spotify's user interface, built using *HTML* and *CSS*.
 ## About
 This project replicates the look and feel of Spotify's web interface, focusing on layout, design, and styling using pure HTML and CSS.
 
-## 🛠️ Built With
+## Built With
 - HTML5
 - CSS3
 
